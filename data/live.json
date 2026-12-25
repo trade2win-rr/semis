@@ -1187,11 +1187,11 @@
     ],
     "errorCount": 1,
     "errors": [
-      "batch-quote : HTTP Error 429: Too Many Requests"
+      "batch-quote : HTTP Error 402: Payment Required"
     ],
     "estimatesUpdatedAt": "2026-12-25T19:21:05Z",
     "fundamentalsUpdatedAt": "2026-12-25T19:21:05Z",
-    "generatedAt": "2026-12-25T19:50:09Z",
+    "generatedAt": "2026-12-25T23:59:18Z",
     "historicalUpdatedAt": "2026-12-25T19:21:05Z",
     "note": "Quote freshness and endpoint entitlements depend on the configured FMP subscription. Company-reported research remains separately sourced from issuer materials.",
     "provider": "Financial Modeling Prep",
