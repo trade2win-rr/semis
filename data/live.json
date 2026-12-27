@@ -1173,7 +1173,7 @@
       {
         "date": "2027-02-24",
         "epsEstimated": 2.87,
-        "revenueEstimated": 130218500000,
+        "revenueEstimated": 130266700000,
         "symbol": "NVDA",
         "time": null
       },
@@ -1208,10 +1208,10 @@
       "income-statement-ttm FORM: HTTP Error 429: Too Many Requests",
       "key-metrics FORM: HTTP Error 429: Too Many Requests"
     ],
-    "estimatesUpdatedAt": "2026-12-26T18:06:21Z",
-    "fundamentalsUpdatedAt": "2026-12-26T18:06:21Z",
-    "generatedAt": "2026-12-26T18:06:21Z",
-    "historicalUpdatedAt": "2026-12-26T18:06:21Z",
+    "estimatesUpdatedAt": "2026-12-27T18:29:16Z",
+    "fundamentalsUpdatedAt": "2026-12-27T18:29:16Z",
+    "generatedAt": "2026-12-27T18:29:16Z",
+    "historicalUpdatedAt": "2026-12-27T18:29:16Z",
     "note": "Quote freshness and endpoint entitlements depend on the configured FMP subscription. Company-reported research remains separately sourced from issuer materials.",
     "provider": "Financial Modeling Prep",
     "providerUrl": "https://financialmodelingprep.com/",
